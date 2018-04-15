@@ -14,9 +14,9 @@ The QR Code also stores the plants ID number, which is used when inserting it in
 
 The output from this application is width and height data, alongside an input and output image file.
 
-![day16 Input](https://imgur.com/n9ercGP)
+![day16 Input](https://imgur.com/YuJP5fN)
 
-![day16 Output](https://imgur.com/zGKmP5E)
+![day16 Output](https://imgur.com/iDXIT8K)
 
 
 
